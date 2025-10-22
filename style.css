@@ -1,0 +1,213 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.main{
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50% rgba(0,0,0,0.5)50%);
+    background-image: url(the-new-york-public-library-iocAGaAQjzk-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+.icon{
+    width: 200px;
+    height: 70px;
+    float: left;
+}
+.ho1:hover{
+    background-color: salmon;
+    color: blue;
+    padding: 3px;
+    border-radius: 10px;
+}
+.ho2:hover{
+    background-color: salmon;
+    color: blue;
+    padding: 3px;
+    border-radius: 10px;
+}
+.ho3:hover{
+    background-color: salmon;
+    color: blue;
+    padding: 3px;
+    border-radius: 10px;
+}
+.ho4:hover{
+    background-color: salmon;
+    color: blue;
+    padding: 3px;
+    border-radius: 10px;
+}
+.ho5:hover{
+    background-color: salmon;
+    color: blue;
+    padding: 3px;
+    border-radius: 10px;
+}
+.ho6:hover{
+    background-color: salmon;
+    color: blue;
+    padding: 3px;
+    border-radius: 10px;
+}
+.ho7:hover{
+    background-color: salmon;
+    color: blue;
+    padding: 3px;
+    border-radius: 10px;
+}
+.menu{
+     justify-content: center;
+     display:flex;
+     color:white;
+     padding: 20px;
+}
+ul{
+   display: flex;
+   list-style: none;
+   width: 80%;             
+   justify-content: space-between;
+}
+ul a{
+    text-decoration: none;
+    color:rgb(7, 7, 54);
+}
+
+/* .search{
+    color:blue;
+    background-color: blue;
+    border: solid blue;
+} */
+
+.button{
+    border: none;
+    background-color: transparent;
+    color: blue;
+    
+}
+.salmon{
+    color: salmon;
+}
+.white{
+    color:rgb(7, 7, 54);
+}
+.hero{
+    position: absolute;
+    top: 150px;
+    left: 150px;
+    font-size: 60px;
+   
+}
+.prgrp{
+    position: absolute;
+    top: 300px;
+    left: 150px;
+    color:black;
+    font-size: 20px;
+}
+.bttn{
+    position: absolute;
+    top: 400px;
+    left: 150px;
+    /* border: solid blue;
+    border-radius: 15px;
+    padding: 10px; */
+    
+}
+.JOC{
+   background-color: salmon;
+   padding: 10px;
+   border-radius: 5px;  
+   color: white;  
+}
+/* .JOC:hover{
+    background-color: green;
+    color: blue;
+    padding: 15px;
+    border-radius: 10px;
+} */
+.EP{
+    padding: 10px;
+    border-radius: 5px;
+    background-color: transparent;
+    color:rgb(7, 7, 54);
+}
+/* .join{
+    padding: -10px;
+    border: solid 5px blue;
+    color:blue;
+} */
+ .Alhaji{
+    position: absolute;
+    top: 400px;
+    left: 150px;
+ }
+ .sani{
+    background-color:black ;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid white;
+    border-radius: 50%;
+    margin-top: 70px;
+    margin-left: 40px;
+
+ }
+ .anas{
+    background-color:white ;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid white;
+    border-radius: 50%;
+    margin-top: -42px;
+    margin-left:60px ;
+ }
+ .haruna{
+    background-color:black ;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid white;
+    border-radius: 50%;
+    margin-top: -42px;
+    margin-left: 80px;
+ }
+ .hamza{
+    background-color:white ;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid white;
+    border-radius: 50%;
+    margin-top: -41px;
+    margin-left: 100px;
+ }
+ .musa{
+    background-color:black ;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid white;
+    border-radius: 50%;
+    margin-top: -41px;
+    margin-left: 120px;
+ }
+ .mama{
+    background-color:white ;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+    border: 1px solid white;
+    border-radius: 50%;
+    margin-top: -41px;
+    margin-left: 140px;
+ }
+ .Bello{
+    color: white;
+ }
+ .hajiya{
+    margin-top: 30%;
+    margin-right: 70%;
+ }
